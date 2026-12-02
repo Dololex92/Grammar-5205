@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 402" fill="none">
+<defs>
+ <path id="arch" d="M0 221V65a65 65 0 0 1 130 0v156Z"/>
+ <clipPath id="ac"><use href="#arch"/></clipPath>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .33 0 0 0 0 .25 0 0 0 0 .23 2 0 0 0 -.8"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in2="SourceGraphic" mode="multiply"/></filter>
+ <pattern id="blue" width="60" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)"><path fill="#315bd5" d="M0 0h60v46H0z"/><path fill="#4d79e5" d="M0 0h33L19 23 0 32zm60 22v24H23l15-13z"/><path fill="#2848b1" d="m40 0 20 9v12L30 26z"/></pattern>
+ <pattern id="gold" width="75" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(14)"><path fill="#ead263" d="M0 0h75v60H0z"/><path fill="#f4df86" d="M0 0h34l20 25L5 46zm75 31v29H34z"/><path fill="#dfc451" d="m50 0 25 8v20L42 35z"/></pattern>
+</defs>
+<path d="M75 364c84-15 450-24 661-5 29 3 32 12 5 18-122 22-508 20-653 4-49-6-38-12-13-17Z" fill="#eeebdc" opacity=".68"/>
+<g filter="url(#grain)">
+<g transform="translate(248 42)"><use href="#arch" fill="#f4c9d9"/><g clip-path="url(#ac)"><path d="M0 0h28v221H0z" fill="#efaecb"/><path d="m-15 96 160-81M-15 157l160-81" stroke="#fbe2ea" stroke-width="11" opacity=".7"/><path d="M52-8v229m39-229v229M0 105h130" stroke="#966e78" stroke-width="1.4"/><path d="M0 66h130M0 210h130" stroke="#fdf5ec" stroke-width="5"/></g></g>
+<g transform="translate(398 42)"><use href="#arch" fill="#f5cedd"/><g clip-path="url(#ac)"><path d="M0 0h23v221H0z" fill="#efaecb"/><path d="m-15 111 160-81M-15 175l160-81" stroke="#fbe2ea" stroke-width="11" opacity=".7"/><path d="M43-8v229m38-229v229M0 105h130" stroke="#966e78" stroke-width="1.4"/><path d="M0 66h130M0 210h130" stroke="#fdf5ec" stroke-width="5"/></g></g>
+<!-- Floor plant -->
+<path d="M112 319c-21-30-32-44-22-60 23 10 28 34 27 55" fill="#6b9a74"/><path d="M104 314c-24-4-44-19-41-37 29-1 42 12 47 37" fill="#a8b488"/><path d="M111 319c1-30 15-53 37-62 9 16-7 43-31 60" fill="#497e61"/><path d="M99 319h43l-7 41h-29z" fill="#e0ac98"/><path d="M95 315h51v8H95z" fill="#edc0ab"/>
+<!-- Left learner and chair -->
+<path d="m169 294-10 72m49-71 10 71m-54-42h49" stroke="#393734" stroke-width="7" stroke-linecap="round"/><path d="M153 290h68" stroke="#47413d" stroke-width="11" stroke-linecap="round"/>
+<path d="m265 346 5 17 19 1c4 1 3 6-1 7h-25l-6-22m53-17 11 13 15-3c5-1 6 4 2 6l-19 9-14-18" fill="#342d29"/>
+<path d="M165 251c11-14 40-15 61-9l53 6c15 0 22 7 27 20l20 67-14 7-35-62-28-1 24 71-16 5-37-66c-28 5-55 3-57-20z" fill="#729f7a"/><path d="m191 283 38-18 39 7 22-12 17 16-10 16-20-12-28-1 11 33-21 6-19-29z" fill="#527f61" opacity=".64"/>
+<path d="M196 144c5-12 18-15 28-10 8 5 10 13 9 22l5 8-7 4c-1 14-15 17-24 10l-3 11-13-6 5-21z" fill="#aa6854"/><path d="M193 164c-9-7-9-20-4-29 4-9 18-13 28-10 10 2 19 5 19 14-7 5-16 4-22 1l-7 15c-5-4-10 0-8 6l-1 10z" fill="#302a28"/><path d="M226 155h1m-1 17 4 1" stroke="#48302b" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M189 178c16-5 28 3 36 18l16 25 32-11 5 12-39 22c-8 3-14-1-25-10l9 19c-14 13-48 16-65 8-1-22 8-69 31-83z" fill="url(#blue)"/>
+<path d="m263 200 20-9 7 4-8 8 15-6 2 4-18 13-13 7z" fill="#aa6854"/>
+<!-- Open book -->
+<path d="M239 187c15-4 29-1 42 8l-12 35c-15-7-26-7-41-4z" fill="#fff8e9"/><path d="M281 195c9-10 22-12 36-8l-13 35c-11-3-24-1-35 8z" fill="#e8e9dc"/><path d="m245 196 23 5m-25 2 23 5m-25 2 23 5m24-14 19-5m-22 12 19-5" stroke="#a4a997" stroke-width="1.3" stroke-linecap="round"/>
+<path d="m210 215 33 14 30-10 5 11-33 16c-5 2-10 1-15-1l-34-13z" fill="#3b65dd"/><path d="m268 221 12-8 7 1-7 6 12-1 2 3-13 9-9 1z" fill="#aa6854"/>
+<!-- Right learner, long hair and skirt -->
+<path d="m585 281 15 1-8 65-6 12-9-2zm34 1 15 1 1 70-9 6-6-7z" fill="#995d55"/><path d="M578 346h14l-3 24h-24c-5-1-5-5-1-7l12-4zm43 0 13-1 4 24-24 2c-4-1-5-5 0-7l9-5z" fill="#383632"/><path d="m583 342 10 2-1 8-13-1zm37 1 15-1v8l-14 1z" fill="#f9eddd"/>
+<path d="M602 178c15-5 28 1 36 14 8 14 9 40 14 61l15 53c-34 9-78 7-111-4l16-47 9-52c3-14 10-21 21-25z" fill="url(#gold)"/>
+<path d="M593 181l4-18c-11 1-19-4-20-12l-8-3 7-7c1-16 11-23 25-20 12 3 18 13 15 26l-6 32z" fill="#995d55"/><path d="M577 134c1-14 9-21 21-21 16 0 21 12 27 25 12 26 20 52 23 76 2 13-7 15-13 7-15-17-24-54-31-67l-4-14c-5-8-13-8-23-6z" fill="#383434"/><path d="M582 142h1" stroke="#3b2928" stroke-width="2" stroke-linecap="round"/>
+<path d="m597 197 4 15-22 25-28-10 2-10 22 6z" fill="#995d55"/>
+<g transform="rotate(-15 567 223)"><path d="M541 197h38v51h-38z" fill="#538064"/><path d="M545 198h31v49h-31z" fill="#6e9a78"/><path d="M551 207h18m-18 5h13" stroke="#e3ead7" stroke-width="1.6"/></g>
+<path d="m626 202 9 4-8 31c-2 8-7 11-14 10l-44-9-3-9 47 4z" fill="#a66b61"/><path d="m568 230-9-7-5 3 4 7-3 1 3 5 12 1z" fill="#a66b61"/>
+<!-- Loose books and mug -->
+<path d="M685 347h49v17h-49z" fill="#e2b267"/><path d="M680 338h48v11h-48z" fill="#5e86d7"/><path d="M690 327h43v12h-43z" fill="#668e73"/><path d="M692 330h38m-47 11h42m-35 11h42m-42 5h36" stroke="#fff4de" stroke-width="1.3" opacity=".7"/><path d="M703 306h18v20h-18z" fill="#eab4c6"/><path d="M721 310h4a5 5 0 0 1 0 10h-4" stroke="#eab4c6" stroke-width="2"/>
+</g>
+<!-- hand-drawn annotation bubbles -->
+<g transform="rotate(-7 123 151)"><path d="M79 137c11-6 78-6 92 0 8 4 8 23 1 29-4 3-12 4-19 4l-9 9-2-9c-33 2-56 0-63-4-8-5-8-24 0-29Z" fill="#dce9da"/><text x="125" y="157" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" fill="#345945">I went yesterday.</text></g>
+<g transform="rotate(8 685 135)"><path d="M630 123c15-7 93-7 111 0 8 5 8 23-1 28-13 5-60 5-83 4l-13 9 2-10c-9 0-14-1-18-4-7-5-6-23 2-27Z" fill="#f8e5a5"/><text x="685" y="144" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" fill="#584820">I’ve been there!</text></g>
+<path d="M128 213v15m-8-7h16m568 18v18m-9-9h18M227 73v10m-5-5h10m327 39v15m-7-7h14" stroke="#c7a755" stroke-width="1.8" stroke-linecap="round"/><circle cx="82" cy="229" r="3" fill="#d0a9b3"/><circle cx="744" cy="209" r="3" fill="#8da28d"/>
+</svg>
